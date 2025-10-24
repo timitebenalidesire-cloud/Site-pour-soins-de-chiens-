@@ -1,0 +1,178 @@
+
+*{
+    margin: 0px;
+    padding: 0%;
+}
+body{
+    background-color: #e3eeff;
+}
+header{
+    background-color:#479fd1;
+    height: 150px;
+}
+.liens_header{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+
+
+}
+h1{
+    text-align: center;
+    font-family: "BBH Sans Bartle", sans-serif;
+ 
+
+
+}
+.first_races{
+ display: flex;
+justify-content:space-around;
+}
+.scnd_race{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.image{
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    border: solid ;
+}
+.img-simple{
+    width: 100%;
+    height: 200vh
+}
+.baniere{
+    background-image: url(baniere.chiots.jpeg);
+    background-size: cover;
+    background-position: center;
+   
+    
+}
+.lienshead{
+    text-decoration: none;
+color: gray;
+}
+.lienshead:hover{
+    opacity: 0.7 ;
+    border: solid ;
+    padding: 15px;
+   
+}
+footer{
+    background-color:#9184a2;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.baniere.chiots.jpeg{
+    height: 100vh ;
+}
+.petits_logos{
+    width: 50px;
+    height: 50px;
+}
+.mes_applis{
+   display: flex;
+   justify-content: flex-end;
+   gap: 15px;
+  flex-direction: column;
+  padding: 30px;
+}
+.liens_footer{
+    color: white;
+    font-family: "Montserrat", sans-serif;
+   font-size: 30px;
+    display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  grid-area: 15px;
+}
+a{
+     text-decoration:none;
+}
+.petits_logos:hover{
+    opacity: 0.7;
+
+}
+.petits_logos:active{
+    background-color: aliceblue;
+
+}
+.aliment{
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 10px;
+   font-family: "Montserrat", sans-serif;
+   font-size: 100px;
+}
+.img_aliment{
+    width: 20%;
+    height: 300px;
+}
+.card {
+  width: 300px;;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  font-family: Arial, sans-serif;
+}
+.img_almt{
+    width: 400px;
+    height: 400px;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.card h3 {
+  margin: 10px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+.card button {
+  margin: 10px;
+  padding: 10px 15px;
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #cc0000;
+}
+.flex_column1{
+   display: flex;
+justify-content: space-around;
+padding: 100px;
+}
+.flex_column2{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 100px;
+}
+a:hover{
+    opacity: 0.7;
+}
+a:active{
+    color: #ccc;
+}
+.image:hover{
+    opacity: 0.7;
+}
